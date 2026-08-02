@@ -1,0 +1,18 @@
+# Ignore everything by default
+*
+
+# Keep EgrakiTracker folder and its contents
+!EgrakiTracker/
+!EgrakiTracker/**
+
+# Keep repo metadata and documentation
+!.gitignore
+!.gitattributes
+!README.md
+!LICENSE
+
+# Ignore common generated folders and files
+bin/
+obj/
+*.user
+*.log
