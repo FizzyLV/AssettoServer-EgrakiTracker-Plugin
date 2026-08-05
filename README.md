@@ -1,7 +1,12 @@
 
-## About
-
-
+## LINKS
+[![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cCTEg2xVGz) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/fizzyworksas) [![YouTube](https://img.shields.io/badge/YouTube-Gunma%20Legends-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Gunma_Legends) [![TikTok](https://img.shields.io/badge/TikTok-@gunma__legends-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@gunma_legends)
+## Egraki Tracker
+AssettoServer plugin that tracks drift score based on angle speed and how long a tandem train is.
+<p>
+  <img src="advertisement.gif" alt="Demo" width="900">
+</p>
+Basic functioning leaderboard using a sqlite database, many updates to come!
 
 ## License
 AssettoServer is a custom game server for Assetto Corsa developed with freeroam in mind. It greatly improves upon the default game server by fixing various security issues and providing new features like AI traffic and dynamic weather.
