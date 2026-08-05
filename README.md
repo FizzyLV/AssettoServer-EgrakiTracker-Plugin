@@ -1,7 +1,9 @@
 
 ## About
-
-
+[![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=social&logo=discord)](https://discord.gg/cCTEg2xVGz)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Donate-FF5E5B?style=social&logo=ko-fi)](https://ko-fi.com/fizzyworksas)
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=social&logo=youtube)](https://www.youtube.com/@Gunma_Legends)
+[![TikTok](https://img.shields.io/badge/TikTok-Follow-000000?style=social&logo=tiktok)](https://www.tiktok.com/@gunma_legends)
 
 ## License
 AssettoServer is a custom game server for Assetto Corsa developed with freeroam in mind. It greatly improves upon the default game server by fixing various security issues and providing new features like AI traffic and dynamic weather.
